@@ -1,0 +1,399 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Identity",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Map.Identity",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Enum",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Map.Enum",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "WeakMapDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Map.WeakMapDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Concurrent",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Map.Concurrent",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "HashTable",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Map.HashTable",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "TreeMapDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Map.TreeMapDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Linkedhash",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Map.Linkedhash",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "LinkedHash",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Map.LinkedHash",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Hash",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Map.Hash",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Singleton",
+            "request": "launch",
+            "mainClass": "Project2/Classes.Singleton",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Serial",
+            "request": "launch",
+            "mainClass": "Project2/Collections.SerialConcepts.Serial",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "ComparatorDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.ComparableComparator.ComparatorDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Comparabledem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.ComparableComparator.Comparabledem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Project2/Employee",
+            "request": "launch",
+            "mainClass": "Project2/Employee",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Project2/Comparabledem",
+            "request": "launch",
+            "mainClass": "Project2/Comparabledem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Project2/Comparable",
+            "request": "launch",
+            "mainClass": "Project2/Comparable",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "QueueDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Queue.QueueDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "TreeSetDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Set.SortedSet.TreeSetDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "LinkedHashSetDemo",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Set.SetInterface.LinkedHashSetDemo",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "HashSetDemo",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Set.SetInterface.HashSetDemo",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "HashSetdem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Set.SetInterface.HashSetdem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "HshSetdem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Set.SetInterface.HshSetdem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "UserDefined",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Cursors.UserDefined",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "ListIteratorDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Cursors.ListIteratorDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "IteratorHeterogeneousExample",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Cursors.IteratorHeterogeneousExample",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "IteratorDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Cursors.IteratorDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Cursors",
+            "request": "launch",
+            "mainClass": "Project2/Collections.Cursors.Cursors",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "StackDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.List.StackDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "VectorDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.List.VectorDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "LinkedListDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.List.LinkedListDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "LinkedList",
+            "request": "launch",
+            "mainClass": "Project2/Collections.List.LinkedList",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "ArrayListDem",
+            "request": "launch",
+            "mainClass": "Project2/Collections.List.ArrayListDem",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "ArrayList",
+            "request": "launch",
+            "mainClass": "Project2/Collections.List.ArrayList",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "GarbageCollector",
+            "request": "launch",
+            "mainClass": "Project2/Classes.GarbageCollector",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "ObjectClass",
+            "request": "launch",
+            "mainClass": "Project2/Classes.ObjectClass",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Wrapper",
+            "request": "launch",
+            "mainClass": "Project2/Classes.Wrapper",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "AnonymousClass",
+            "request": "launch",
+            "mainClass": "Project2/Classes.AnonymousClass",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Localinner",
+            "request": "launch",
+            "mainClass": "Project2/Classes.Localinner",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "InnerClass",
+            "request": "launch",
+            "mainClass": "Project2/Classes.InnerClass",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "DeamonThread",
+            "request": "launch",
+            "mainClass": "Project2/Multithreading.DeamonThread",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Deadlock1",
+            "request": "launch",
+            "mainClass": "Project2/Multithreading.Deadlock1",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "InterThread",
+            "request": "launch",
+            "mainClass": "Project2/Multithreading.InterThread",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "InterThread",
+            "request": "launch",
+            "mainClass": "Project2/InterThread1.InterThread",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Deadlock1",
+            "request": "launch",
+            "mainClass": "Project2/Deadlock.Deadlock1",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Synchro2",
+            "request": "launch",
+            "mainClass": "Project2/Synchornization.Synchro2",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Synchro1",
+            "request": "launch",
+            "mainClass": "Project2/Synchornization.Synchro1",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Yield",
+            "request": "launch",
+            "mainClass": "Project2/Multithreading.Yield",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "joins",
+            "request": "launch",
+            "mainClass": "Project2/Multithreading.joins",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Sleep",
+            "request": "launch",
+            "mainClass": "Project2/Multithreading.Sleep",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "MultiMethods1",
+            "request": "launch",
+            "mainClass": "Project2/Multithreading.MultiMethods1",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "MultiMethods",
+            "request": "launch",
+            "mainClass": "Project2/Multithreading.MultiMethods",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Multi1",
+            "request": "launch",
+            "mainClass": "Project2/Multithreading.Multi1",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Basics",
+            "request": "launch",
+            "mainClass": "Project2/FileHandling.Basics",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "BankTransaction",
+            "request": "launch",
+            "mainClass": "Project2/Exceptional_handling.BankTransaction",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Stringprgs",
+            "request": "launch",
+            "mainClass": "Project2/Programs.Stringprgs",
+            "projectName": "Project2"
+        },
+        {
+            "type": "java",
+            "name": "Run with Package Support",
+            "request": "launch",
+            "mainClass": "${java.class.name}",
+            "projectName": "Project2",
+            "console": "integratedTerminal"
+        }
+    ]
+  }
+  
